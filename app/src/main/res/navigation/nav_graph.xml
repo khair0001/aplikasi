@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashScreenActivity">
+
+    <!-- Splash Screen -->
+    <activity
+        android:id="@+id/splashScreenActivity"
+        android:name="com.mobile.ar.ui.splashscreen.SplashScreenActivity"
+        android:label="@string/app_name" />
+
+    <!-- Menu Utama -->
+    <activity
+        android:id="@+id/mainActivity"
+        android:name="com.mobile.ar.ui.menu.MainActivity"
+        android:label="@string/navigation_menu" />
+
+</navigation>

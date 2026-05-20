@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    tools:context=".ui.menu.MainActivity">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/gradient_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/app_name" />
+
+    <!-- Main Content -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Title -->
+
+        <!-- Subtitle -->
+
+        <TextView
+            android:id="@+id/main_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.02"
+            android:text="@string/welcome_title"
+            android:textColor="@color/md_theme_light_primary"
+            android:textSize="56sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            app:layout_constraintBottom_toTopOf="@+id/main_subtitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <TextView
+            android:id="@+id/main_subtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_subtitle"
+            android:textSize="18sp"
+            android:textColor="@color/md_theme_light_outline"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:letterSpacing="0.01"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/main_title"
+            app:layout_constraintBottom_toTopOf="@+id/button_container"
+            app:layout_constraintHorizontal_bias="0.5" />
+
+        <!-- START Button dengan Glow Effect -->
+        <FrameLayout
+            android:id="@+id/button_container"
+            android:layout_width="0dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="32dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/main_subtitle"
+            app:layout_constraintBottom_toTopOf="@+id/buttons_row"
+            app:layout_constraintVertical_bias="0.5">
+
+            <!-- Glow background (hidden, shown on interaction) -->
+            <View
+                android:id="@+id/button_glow"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/button_glow_background"
+                android:alpha="0" />
+
+            <!-- Button utama -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_start"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/btn_start"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"
+                app:cornerRadius="16dp"
+                app:backgroundTint="@color/md_theme_light_primary"
+                app:elevation="8dp"
+                app:icon="@drawable/ic_ar_icon"
+                app:iconGravity="textStart"
+                app:iconSize="28dp" />
+        </FrameLayout>
+
+        <!-- Additional Buttons Row (PETUNJUK dan ABOUT) -->
+        <LinearLayout
+            android:id="@+id/buttons_row"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="24dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <!-- PETUNJUK Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_guide"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="@string/btn_guide"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02"
+                app:cornerRadius="12dp"
+                app:backgroundTint="@color/md_theme_light_secondary"
+                app:elevation="6dp"
+                app:strokeWidth="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_about"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:letterSpacing="0.02"
+                android:text="@string/btn_about"
+                android:textColor="@android:color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/md_theme_light_tertiary"
+                app:cornerRadius="12dp"
+                app:elevation="6dp"
+                app:strokeWidth="0dp" />
+
+            <!-- ABOUT Button -->
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

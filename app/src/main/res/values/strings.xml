@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">SciStep</string>
+    
+    <!-- Splash Screen -->
+    <string name="app_title">SciStep</string>
+    <string name="app_subtitle">Belajar Fisika dengan AR</string>
+    
+    <!-- Menu Utama -->
+    <string name="welcome_title">SciStep</string>
+    <string name="welcome_subtitle">Belajar Fisika dengan Augmented Reality</string>
+    <string name="btn_start">START</string>
+    <string name="btn_start_description">Mulai Pembelajaran</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_menu">Menu</string>
+    <string name="navigation_ar">AR Camera</string>
+    
+    <!-- Tombol Menu Tambahan -->
+    <string name="btn_guide">PETUNJUK</string>
+    <string name="btn_about">ABOUT</string>
+    <string name="btn_guide_description">Lihat Panduan Penggunaan</string>
+    <string name="btn_about_description">Informasi Aplikasi</string>
+    
+    <!-- Petunjuk Activity -->
+    <string name="guide_title">Petunjuk Penggunaan</string>
+    <string name="guide_section_start">Cara Memulai Game</string>
+    <string name="guide_section_scan">Cara Scan Marker AR</string>
+    <string name="guide_section_play">Cara Bermain Ular Tangga</string>
+    <string name="guide_section_dice">Cara Menggunakan Dadu</string>
+    <string name="guide_section_reward">Reward dan Punishment</string>
+    
+    <string name="guide_content_start">1. Tekan tombol START pada menu utama\n2. Berikan akses kamera ke aplikasi\n3. Siapkan marker AR yang sudah disediakan\n4. Mulai scan marker untuk memulai game</string>
+    <string name="guide_content_scan">1. Buka kamera AR dari aplikasi\n2. Arahkan kamera ke marker fisika\n3. Tunggu hingga marker terdeteksi (biasanya 2-3 detik)\n4. Game akan otomatis dimulai setelah scan berhasil</string>
+    <string name="guide_content_play">1. Papan ular tangga akan muncul dalam AR\n2. Tekan tombol dadu untuk memulai\n3. Karakter akan bergerak sesuai angka dadu\n4. Hindari kepala ular dan naiki tangga untuk memenangkan game</string>
+    <string name="guide_content_dice">1. Tap tombol DADU pada layar\n2. Dadu akan berputar dengan efek animasi\n3. Tunggu hingga animasi selesai\n4. Hasil dadu akan ditampilkan dan karakter bergerak otomatis</string>
+    <string name="guide_content_reward">• Naik tangga = +10 poin bonus\n• Menang = 100 poin\n• Kalah = -20 poin\n• Ular = -15 poin dan mundur 3 langkah</string>
+    <string name="btn_back">Kembali</string>
+    
+    <!-- About Activity -->
+    <string name="about_title">Tentang SciStep</string>
+    <string name="about_app_name">Nama Aplikasi</string>
+    <string name="about_app_name_value">SciStep - Pembelajaran Fisika AR</string>
+    <string name="about_description">Deskripsi</string>
+    <string name="about_description_value">Aplikasi edukatif inovatif yang menggabungkan teknologi Augmented Reality dengan permainan edukatif untuk membuat pembelajaran Fisika menjadi lebih menyenangkan dan interaktif. Dengan gameplay yang engaging, siswa dapat belajar konsep fisika sambil bermain.</string>
+    <string name="about_version">Versi</string>
+    <string name="about_version_value">1.0.0</string>
+    <string name="about_developer">Developer/Tim</string>
+    <string name="about_developer_value">Tim Pengembang SciStep\nUniversitas [Nama Universitas]\nJurusan Teknik Informatika</string>
+    <string name="about_technology">Teknologi</string>
+    <string name="about_technology_value">• Kotlin - Bahasa pemrograman modern\n• ARCore - Framework AR dari Google\n• CameraX - Library kamera modern\n• Sceneform - Library 3D AR\n• Material Design 3 - UI/UX design system\n• Android Jetpack - Development tools</string>
+    <string name="about_build_info">Informasi Build</string>
+    <string name="about_min_sdk">Min SDK: API 26 (Android 8.0)</string>
+    <string name="about_target_sdk">Target SDK: API 36 (Android 15)</string>
+</resources>

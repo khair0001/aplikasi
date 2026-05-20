@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/menu_background"
+    tools:context=".ui.menu.PetunjukActivity">
+
+    <!-- Gradient Background -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <View
+            android:id="@+id/gradient_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/menu_gradient_background" />
+
+        <!-- Main Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Header Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/guide_title"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_primary"
+                    android:letterSpacing="0.02" />
+
+                <View
+                    android:layout_width="80dp"
+                    android:layout_height="3dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@color/md_theme_light_secondary" />
+            </LinearLayout>
+
+            <!-- Section 1: Cara Memulai Game -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/guide_section_background"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/guide_section_title_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:letterSpacing="0.01"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/guide_section_content_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="@color/md_theme_light_onBackground"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Section 2: Cara Scan Marker -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/guide_section_background"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/guide_section_title_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:letterSpacing="0.01"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/guide_section_content_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="@color/md_theme_light_onBackground"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Section 3: Cara Bermain Ular Tangga -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/guide_section_background"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/guide_section_title_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:letterSpacing="0.01"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/guide_section_content_3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="@color/md_theme_light_onBackground"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Section 4: Cara Menggunakan Dadu -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/guide_section_background"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/guide_section_title_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:letterSpacing="0.01"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/guide_section_content_4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="@color/md_theme_light_onBackground"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Section 5: Reward dan Punishment -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/guide_section_background"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/guide_section_title_5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_secondary"
+                    android:letterSpacing="0.01"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/guide_section_content_5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="@color/md_theme_light_onBackground"
+                    android:lineSpacingExtra="6dp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</ScrollView>

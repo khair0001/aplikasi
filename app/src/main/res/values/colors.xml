@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Biru Futuristik -->
+    <color name="md_theme_light_primary">#0066FF</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E7F0FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#000066</color>
+
+    <!-- Secondary Colors - Ungu Neon -->
+    <color name="md_theme_light_secondary">#8800FF</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#F0E7FF</color>
+    <color name="md_theme_light_onSecondaryContainer">#330066</color>
+
+    <!-- Tertiary Colors - Cyan Neon -->
+    <color name="md_theme_light_tertiary">#00D9FF</color>
+    <color name="md_theme_light_onTertiary">#000000</color>
+    <color name="md_theme_light_tertiaryContainer">#E7FFFF</color>
+    <color name="md_theme_light_onTertiaryContainer">#003333</color>
+
+    <!-- Background & Surface -->
+    <color name="md_theme_light_background">#FFFFFF</color>
+    <color name="md_theme_light_surface">#FFFBFE</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+
+    <!-- Error Color -->
+    <color name="md_theme_light_error">#B3261E</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#F9DEDC</color>
+    <color name="md_theme_light_onErrorContainer">#410E0B</color>
+
+    <!-- Outline -->
+    <color name="md_theme_light_outline">#79747E</color>
+    <color name="md_theme_light_outlineVariant">#CAC7D0</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="md_theme_dark_primary">#4D94FF</color>
+    <color name="md_theme_dark_onPrimary">#000033</color>
+    <color name="md_theme_dark_primaryContainer">#0047CC</color>
+    <color name="md_theme_dark_onPrimaryContainer">#E7F0FF</color>
+
+    <color name="md_theme_dark_secondary">#BB80FF</color>
+    <color name="md_theme_dark_onSecondary">#4D0099</color>
+    <color name="md_theme_dark_secondaryContainer">#6600CC</color>
+    <color name="md_theme_dark_onSecondaryContainer">#F0E7FF</color>
+
+    <color name="md_theme_dark_tertiary">#47F7FF</color>
+    <color name="md_theme_dark_onTertiary">#004D4D</color>
+    <color name="md_theme_dark_tertiaryContainer">#005F5F</color>
+    <color name="md_theme_dark_onTertiaryContainer">#E7FFFF</color>
+
+    <color name="md_theme_dark_background">#1C1B1F</color>
+    <color name="md_theme_dark_surface">#1C1B1F</color>
+    <color name="md_theme_dark_onBackground">#E8E7EB</color>
+    <color name="md_theme_dark_onSurface">#E8E7EB</color>
+
+    <color name="md_theme_dark_error">#F2B8B5</color>
+    <color name="md_theme_dark_onError">#601410</color>
+    <color name="md_theme_dark_errorContainer">#8C1D18</color>
+    <color name="md_theme_dark_onErrorContainer">#F9DEDC</color>
+
+    <color name="md_theme_dark_outline">#938F99</color>
+    <color name="md_theme_dark_outlineVariant">#49454E</color>
+
+    <!-- Custom Colors untuk Futuristik -->
+    <color name="neon_blue">#00FFFF</color>
+    <color name="neon_purple">#FF00FF</color>
+    <color name="neon_pink">#FF0080</color>
+    <color name="glow_blue">#0099FF</color>
+    <color name="dark_bg">#0F0F1E</color>
+    <color name="gradient_start">#0066FF</color>
+    <color name="gradient_end">#8800FF</color>
+</resources>
